@@ -1,0 +1,544 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 9 0 R /F2 10 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 9 0 R /F2 10 0 R >> >> /Contents 7 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 9 0 R /F2 10 0 R >> >> /Contents 8 0 R >>
+endobj
+6 0 obj
+<< /Length 4810 >>
+stream
+BT
+/F2 13 Tf
+0.000 Tw
+1 0 0 1 64.000 771.890 Tm
+(ESTUDOS BáSICOS DE LARAVEL) Tj
+ET
+BT
+/F1 11 Tf
+2.017 Tw
+1 0 0 1 64.000 751.890 Tm
+(Esta trilha reúne os principais tópicos para estudar Laravel com foco em uma) Tj
+ET
+BT
+/F1 11 Tf
+6.576 Tw
+1 0 0 1 64.000 735.890 Tm
+(aplicação backend construída como API RESTful. A ordem abaixo prioriza) Tj
+ET
+BT
+/F1 11 Tf
+0.088 Tw
+1 0 0 1 64.000 719.890 Tm
+(fundamentos antes de entrar em autenticação, autorização, recursos JSON e testes) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 703.890 Tm
+(de endpoints.) Tj
+ET
+BT
+/F1 11 Tf
+1.140 Tw
+1 0 0 1 64.000 683.890 Tm
+(Configuração e ambiente. Estude o arquivo .env, os arquivos em config, conexão) Tj
+ET
+BT
+/F1 11 Tf
+4.169 Tw
+1 0 0 1 64.000 667.890 Tm
+(MySQL, APP_ENV, APP_DEBUG, APP_URL, cache de configuração e o comando php) Tj
+ET
+BT
+/F1 11 Tf
+0.088 Tw
+1 0 0 1 64.000 651.890 Tm
+(artisan config:clear. Em projetos reais, credenciais de banco remoto devem ficar) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 635.890 Tm
+(somente em arquivos de ambiente e nunca em código versionado.) Tj
+ET
+BT
+/F1 11 Tf
+6.669 Tw
+1 0 0 1 64.000 615.890 Tm
+(Estrutura do projeto. Entenda app, bootstrap, config, database, public,) Tj
+ET
+BT
+/F1 11 Tf
+6.576 Tw
+1 0 0 1 64.000 599.890 Tm
+(resources, routes e tests. Saber onde cada responsabilidade vive evita) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 583.890 Tm
+(controllers grandes, models com regras demais e configurações espalhadas.) Tj
+ET
+BT
+/F1 11 Tf
+5.928 Tw
+1 0 0 1 64.000 563.890 Tm
+(Rotas e middleware. Aprenda a declarar rotas, agrupar prefixos, aplicar) Tj
+ET
+BT
+/F1 11 Tf
+2.730 Tw
+1 0 0 1 64.000 547.890 Tm
+(middlewares, usar nomes de rotas, listar rotas com php artisan route:list e) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 531.890 Tm
+(entender a diferença entre rotas web e rotas api.) Tj
+ET
+BT
+/F1 11 Tf
+0.610 Tw
+1 0 0 1 64.000 511.890 Tm
+(Controllers e ciclo da requisição. Estude como uma requisição entra no Laravel,) Tj
+ET
+BT
+/F1 11 Tf
+1.254 Tw
+1 0 0 1 64.000 495.890 Tm
+(passa por middlewares, chega ao controller e retorna uma resposta. Controllers) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 479.890 Tm
+(devem orquestrar a ação, não concentrar toda a regra de negócio.) Tj
+ET
+BT
+/F1 11 Tf
+3.337 Tw
+1 0 0 1 64.000 459.890 Tm
+(Requests, validação e responses. Domine Request, dados de entrada, headers,) Tj
+ET
+BT
+/F1 11 Tf
+0.610 Tw
+1 0 0 1 64.000 443.890 Tm
+(query string, body JSON, Form Requests, mensagens de validação e respostas JSON) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 427.890 Tm
+(com status HTTP adequados.) Tj
+ET
+BT
+/F1 11 Tf
+0.080 Tw
+1 0 0 1 64.000 407.890 Tm
+(Migrations e banco de dados. Use migrations para versionar estrutura de tabelas,) Tj
+ET
+BT
+/F1 11 Tf
+3.003 Tw
+1 0 0 1 64.000 391.890 Tm
+(índices, chaves estrangeiras e alterações no schema. Em banco remoto, tenha) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 375.890 Tm
+(cuidado redobrado para não misturar desenvolvimento com produção.) Tj
+ET
+BT
+/F1 11 Tf
+5.211 Tw
+1 0 0 1 64.000 355.890 Tm
+(Eloquent ORM. Estude models, fillable, casts, factories, seeders, scopes,) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 339.890 Tm
+(relacionamentos, paginação, eager loading e prevenção de consultas N+1.) Tj
+ET
+BT
+/F1 11 Tf
+6.789 Tw
+1 0 0 1 64.000 319.890 Tm
+(Segurança e autorização. Aprenda autenticação, policies, gates, hashing,) Tj
+ET
+BT
+/F1 11 Tf
+2.730 Tw
+1 0 0 1 64.000 303.890 Tm
+(proteção de dados sensíveis, mass assignment e boas práticas para não expor) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 287.890 Tm
+(campos internos na API.) Tj
+ET
+BT
+/F1 11 Tf
+0.746 Tw
+1 0 0 1 64.000 267.890 Tm
+(Testes. Foque em testes HTTP, factories, validação, autenticação, autorização e) Tj
+ET
+BT
+/F1 11 Tf
+0.080 Tw
+1 0 0 1 64.000 251.890 Tm
+(respostas JSON. Testes são essenciais para evoluir uma API sem quebrar contratos) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 235.890 Tm
+(existentes.) Tj
+ET
+BT
+/F2 13 Tf
+0.000 Tw
+1 0 0 1 64.000 209.890 Tm
+(TóPICOS PARA CONSTRUçãO DE API RESTFUL) Tj
+ET
+BT
+/F1 11 Tf
+3.260 Tw
+1 0 0 1 64.000 189.890 Tm
+(Instalação da estrutura de API. Em Laravel 13, use php artisan install:api) Tj
+ET
+BT
+/F1 11 Tf
+0.559 Tw
+1 0 0 1 64.000 173.890 Tm
+(quando o projeto ainda não tiver routes/api.php. Esse passo prepara as rotas de) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 157.890 Tm
+(API e integra Sanctum quando necessário.) Tj
+ET
+BT
+/F1 11 Tf
+8.126 Tw
+1 0 0 1 64.000 137.890 Tm
+(Modelagem de recursos. Defina recursos no plural, como /api/students,) Tj
+ET
+BT
+/F1 11 Tf
+0.088 Tw
+1 0 0 1 64.000 121.890 Tm
+(/api/courses e /api/lessons. Cada recurso deve representar uma entidade clara do) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 105.890 Tm
+(domínio.) Tj
+ET
+BT
+/F1 11 Tf
+3.960 Tw
+1 0 0 1 64.000 85.890 Tm
+(Métodos HTTP. Use GET para leitura, POST para criação, PUT ou PATCH para) Tj
+ET
+
+endstream
+endobj
+7 0 obj
+<< /Length 4584 >>
+stream
+BT
+/F1 11 Tf
+0.080 Tw
+1 0 0 1 64.000 777.890 Tm
+(atualização e DELETE para remoção. Evite criar endpoints que executem ações REST) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 761.890 Tm
+(básicas por nomes como /create ou /delete.) Tj
+ET
+BT
+/F1 11 Tf
+3.586 Tw
+1 0 0 1 64.000 741.890 Tm
+(Status codes. Padronize respostas: 200 para sucesso com conteúdo, 201 para) Tj
+ET
+BT
+/F1 11 Tf
+1.140 Tw
+1 0 0 1 64.000 725.890 Tm
+(criação, 204 para sucesso sem conteúdo, 400 para requisição inválida, 401 para) Tj
+ET
+BT
+/F1 11 Tf
+0.965 Tw
+1 0 0 1 64.000 709.890 Tm
+(não autenticado, 403 para proibido, 404 para não encontrado e 422 para erro de) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 693.890 Tm
+(validação.) Tj
+ET
+BT
+/F1 11 Tf
+8.126 Tw
+1 0 0 1 64.000 673.890 Tm
+(API Resource Controllers. Use Route::apiResource para recursos CRUD e) Tj
+ET
+BT
+/F1 11 Tf
+1.670 Tw
+1 0 0 1 64.000 657.890 Tm
+(controllers com index, store, show, update e destroy. Isso mantém a estrutura) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 641.890 Tm
+(previsível.) Tj
+ET
+BT
+/F1 11 Tf
+11.786 Tw
+1 0 0 1 64.000 621.890 Tm
+(Form Requests. Crie classes específicas como StoreStudentRequest e) Tj
+ET
+BT
+/F1 11 Tf
+3.025 Tw
+1 0 0 1 64.000 605.890 Tm
+(UpdateStudentRequest para validar entrada. Isso mantém controllers menores e) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 589.890 Tm
+(regras de validação reutilizáveis.) Tj
+ET
+BT
+/F1 11 Tf
+0.088 Tw
+1 0 0 1 64.000 569.890 Tm
+(API Resources. Use JsonResource para transformar models em JSON controlado. Essa) Tj
+ET
+BT
+/F1 11 Tf
+1.254 Tw
+1 0 0 1 64.000 553.890 Tm
+(camada evita vazamento de campos internos e facilita versionamento do contrato) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 537.890 Tm
+(da API.) Tj
+ET
+BT
+/F1 11 Tf
+4.632 Tw
+1 0 0 1 64.000 517.890 Tm
+(Autenticação com Sanctum. Para clientes externos ou mobile, estude tokens) Tj
+ET
+BT
+/F1 11 Tf
+1.140 Tw
+1 0 0 1 64.000 501.890 Tm
+(Bearer. Para SPA própria, avalie autenticação por cookie. A escolha depende de) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 485.890 Tm
+(quem consome a API.) Tj
+ET
+BT
+/F1 11 Tf
+5.940 Tw
+1 0 0 1 64.000 465.890 Tm
+(Paginação, filtros e ordenação. Listagens devem nascer paginadas. Estude) Tj
+ET
+BT
+/F1 11 Tf
+4.632 Tw
+1 0 0 1 64.000 449.890 Tm
+(paginate, cursorPaginate, filtros por query string e ordenação segura por) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 433.890 Tm
+(colunas permitidas.) Tj
+ET
+BT
+/F1 11 Tf
+0.080 Tw
+1 0 0 1 64.000 413.890 Tm
+(Tratamento de erros. Defina um padrão de erro JSON para validação, autenticação,) Tj
+ET
+BT
+/F1 11 Tf
+5.918 Tw
+1 0 0 1 64.000 397.890 Tm
+(autorização e registros não encontrados. A API deve responder de forma) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 381.890 Tm
+(previsível.) Tj
+ET
+BT
+/F1 11 Tf
+0.098 Tw
+1 0 0 1 64.000 361.890 Tm
+(Versionamento. Considere prefixos como /api/v1 quando houver chance de múltiplos) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 345.890 Tm
+(clientes dependerem do contrato público.) Tj
+ET
+BT
+/F1 11 Tf
+5.940 Tw
+1 0 0 1 64.000 325.890 Tm
+(Documentação da API. Mantenha exemplos de requisição, resposta, headers,) Tj
+ET
+BT
+/F1 11 Tf
+3.260 Tw
+1 0 0 1 64.000 309.890 Tm
+(autenticação e status codes. A documentação reduz dúvidas e ajuda a testar) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 293.890 Tm
+(integrações.) Tj
+ET
+BT
+/F1 11 Tf
+3.754 Tw
+1 0 0 1 64.000 273.890 Tm
+(Testes de contrato. Teste criação, leitura, atualização, remoção, validação) Tj
+ET
+BT
+/F1 11 Tf
+3.586 Tw
+1 0 0 1 64.000 257.890 Tm
+(inválida, acesso não autenticado e acesso não autorizado para cada recurso) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 241.890 Tm
+(principal.) Tj
+ET
+BT
+/F2 13 Tf
+0.000 Tw
+1 0 0 1 64.000 215.890 Tm
+(CUIDADOS COM BANCO MYSQL REMOTO) Tj
+ET
+BT
+/F1 11 Tf
+0.088 Tw
+1 0 0 1 64.000 195.890 Tm
+(Usar MySQL remoto em hospedagem compartilhada pode simplificar o ambiente local,) Tj
+ET
+BT
+/F1 11 Tf
+8.030 Tw
+1 0 0 1 64.000 179.890 Tm
+(mas exige disciplina. O ideal é ter um banco remoto separado para) Tj
+ET
+BT
+/F1 11 Tf
+4.482 Tw
+1 0 0 1 64.000 163.890 Tm
+(desenvolvimento e outro para produção. Nunca rode migrations experimentais) Tj
+ET
+BT
+/F1 11 Tf
+2.200 Tw
+1 0 0 1 64.000 147.890 Tm
+(contra uma base real de produção. Também evite expor credenciais em commits,) Tj
+ET
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 131.890 Tm
+(prints, logs ou documentos públicos.) Tj
+ET
+BT
+/F1 11 Tf
+4.169 Tw
+1 0 0 1 64.000 111.890 Tm
+(Para trabalhar com segurança, revise o .env antes de executar migrations,) Tj
+ET
+BT
+/F1 11 Tf
+1.531 Tw
+1 0 0 1 64.000 95.890 Tm
+(mantenha backups, use nomes de bancos claros por ambiente e valide o APP_ENV.) Tj
+ET
+
+endstream
+endobj
+8 0 obj
+<< /Length 130 >>
+stream
+BT
+/F1 11 Tf
+0.000 Tw
+1 0 0 1 64.000 777.890 Tm
+(Quando houver dados importantes, trate migrations como operação sensível.) Tj
+ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000270 00000 n 
+0000000413 00000 n 
+0000000556 00000 n 
+0000005418 00000 n 
+0000010054 00000 n 
+0000010235 00000 n 
+0000010332 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+10435
+%%EOF
